@@ -19,7 +19,6 @@ His research focuses on the convergence of **wireless sensing**, **computational
 # 🔥 News
 
 <ul class="news-list">
-<li><span class="ntag pub">Publication</span>One first-author paper is accepted in Information. <span class="ndate">(2026/11)</span></li>
 <li><span class="ntag activity">Activity</span>I presented <i>Autonomous Robotic Inspection of Building Thermal Insulation via Subsurface mmWave Sensing</i> (talk and poster) at IEEE/RSJ IROS 2026 in Pittsburgh, PA. <span class="ndate">(2026/09)</span></li>
 <li><span class="ntag activity">Activity</span>I joined the Department of Computer Science and Engineering at the University at Buffalo as a Postdoctoral Associate, working with Prof. Wenyao Xu. <span class="ndate">(2026/09)</span></li>
 <li><span class="ntag award">Award</span>My first-author IEEE/RSJ IROS 2026 paper received the IEEE IES Students and Young Professionals Paper Assistance (SYPA) Award. <span class="ndate">(2026/08)</span></li>
