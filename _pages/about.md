@@ -25,7 +25,7 @@ His research focuses on the convergence of **wireless sensing**, **computational
 <li><span class="ntag pub">Publication</span>One paper is accepted in IEEE HealthCom 2026. <span class="ndate">(2026/08)</span></li>
 <li><span class="ntag activity">Activity</span>I defended my Ph.D. dissertation, <i>Toward High-Resolution and High-Capacity mmWave Sensing Technology for Medical Applications</i>. <span class="ndate">(2026/07)</span></li>
 <li><span class="ntag pub">Publication</span>One paper is accepted in UbiComp/IMWUT 2026. <span class="ndate">(2026/07)</span></li>
-<li><span class="ntag pub">Publication</span>One first-author paper is accepted for oral presentation at ICIBM 2026. <span class="ndate">(2026/07)</span></li>
+<li><span class="ntag pub">Publication</span>One first-author paper is accepted in ICIBM 2026. <span class="ndate">(2026/07)</span></li>
 <li><span class="ntag pub">Publication</span>One first-author paper is accepted in IEEE/RSJ IROS 2026. <span class="ndate">(2026/06)</span></li>
 <li><span class="ntag activity">Activity</span>Demonstrated my mmWave clinical wound-imaging station at the SUNY Research Expo. <span class="ndate">(2026/03)</span></li>
 <li><span class="ntag activity">Activity</span>Ran a Community Engagement Studio at the UB CTSI, gathering design feedback from a 12-member community expert panel. <span class="ndate">(2026/02)</span></li>
@@ -75,6 +75,14 @@ His research focuses on the convergence of **wireless sensing**, **computational
     <div class="ptitle">Pool or Specialize? Anatomic-Site Domain Shift in Melanoma Classification</div>
     <div class="pauthors">Nicholas Wei, Austin Xu, and <b>Xiaoyu Zhang</b></div>
     <div class="pvenue"><em>In Proceedings of the 2026 IEEE International Conference on E-health Networking, Application &amp; Services</em> 2026<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">ICIBM 2026</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Matching Speech Models to ADRD Subtypes: A Mechanistic Benchmark</div>
+    <div class="pauthors"><b>Xiaoyu Zhang</b>, Wei Bo, Anarghya Das, Longxiang Pan, and Wenyao Xu</div>
+    <div class="pvenue"><em>International Conference on Intelligent Biology and Medicine</em> 2026<em></em></div>
   </div>
 </li>
 <li>
