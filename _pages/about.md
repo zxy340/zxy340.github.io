@@ -19,11 +19,9 @@ His research focuses on the convergence of **wireless sensing**, **computational
 # 🔥 News
 
 <ul class="news-list">
-<li><span class="ntag pub">Publication</span>One first-author paper is accepted in Information (MDPI). <span class="ndate">(2026/11)</span></li>
+<li><span class="ntag pub">Publication</span>One first-author paper is accepted in Information. <span class="ndate">(2026/11)</span></li>
 <li><span class="ntag activity">Activity</span>I presented <i>Autonomous Robotic Inspection of Building Thermal Insulation via Subsurface mmWave Sensing</i> (talk and poster) at IEEE/RSJ IROS 2026 in Pittsburgh, PA. <span class="ndate">(2026/09)</span></li>
 <li><span class="ntag activity">Activity</span>I joined the Department of Computer Science and Engineering at the University at Buffalo as a Postdoctoral Associate, working with Prof. Wenyao Xu. <span class="ndate">(2026/09)</span></li>
-<li><span class="ntag pub">Publication</span>One paper is accepted in ACM HumanSys 2026. <span class="ndate">(2026/08)</span></li>
-<li><span class="ntag pub">Publication</span>One paper is accepted in the ACM MobiCom S3 Workshop 2026. <span class="ndate">(2026/08)</span></li>
 <li><span class="ntag award">Award</span>My first-author IEEE/RSJ IROS 2026 paper received the IEEE IES Students and Young Professionals Paper Assistance (SYPA) Award. <span class="ndate">(2026/08)</span></li>
 <li><span class="ntag pub">Publication</span>One paper is accepted in IEEE HealthCom 2026. <span class="ndate">(2026/08)</span></li>
 <li><span class="ntag activity">Activity</span>I defended my Ph.D. dissertation, <i>Toward High-Resolution and High-Capacity mmWave Sensing Technology for Medical Applications</i>. <span class="ndate">(2026/07)</span></li>
@@ -41,19 +39,19 @@ His research focuses on the convergence of **wireless sensing**, **computational
 
 <ul class="publist">
 <li>
-  <div class="pubbadge"><span class="vbadge">IMWUT 2026</span></div>
-  <div class="pubbody">
-    <div class="ptitle">Speech Annotation and Transcription Enhancer (SATE): An Automated System for Child Language Sample Analysis</div>
-    <div class="pauthors">Shuwei Hou, Wei Bo, L. Cao, Varun Shijo, Chuhui Liu, <b>Xiaoyu Zhang</b>, L. Guo, and Wenyao Xu</div>
-    <div class="pvenue"><em>In Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies</em> 2026<em></em></div>
-  </div>
-</li>
-<li>
   <div class="pubbadge"><span class="vbadge">IROS 2026</span></div>
   <div class="pubbody">
     <div class="ptitle">Autonomous Robotic Inspection of Building Thermal Insulation via Subsurface mmWave Sensing</div>
     <div class="pauthors"><b>Xiaoyu Zhang</b>, Ye Zhan, Chenhan Xu, Zhengxiong Li, Chuqin Huang, Yanda Cheng, Licheng Liang, Wei Bo, Jun Xia, Chi Zhou, Hongyue Sun, and Wenyao Xu</div>
     <div class="pvenue"><em>In Proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems</em> 2026<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">IMWUT 2026</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Speech Annotation and Transcription Enhancer (SATE): An Automated System for Child Language Sample Analysis</div>
+    <div class="pauthors">Shuwei Hou, Wei Bo, L. Cao, Varun Shijo, Chuhui Liu, <b>Xiaoyu Zhang</b>, L. Guo, and Wenyao Xu</div>
+    <div class="pvenue"><em>In Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies</em> 2026<em></em></div>
   </div>
 </li>
 <li>
@@ -188,7 +186,7 @@ His research focuses on the convergence of **wireless sensing**, **computational
 - *2015 - 2019* Merit scholarships (graduate and undergraduate), USTC and Hefei University of Technology.
 
 # 📖 Educations
-- *2021.09 - 2026.07*, Ph.D. in Computer Science and Engineering, University at Buffalo, Buffalo, NY, United States. Dissertation: *Toward High-Resolution and High-Capacity mmWave Sensing Technology for Medical Applications*, co-advised by Prof. Wenyao Xu and Prof. Yaxiong Xie.
+- *2021.08 - 2026.08*, Ph.D. in Computer Science and Engineering, University at Buffalo, Buffalo, NY, United States. Dissertation: *Toward High-Resolution and High-Capacity mmWave Sensing Technology for Medical Applications*, co-advised by Prof. Wenyao Xu and Prof. Yaxiong Xie.
 - *2017.09 - 2020.06*, M.Eng. in Electronics and Communication Engineering, University of Science and Technology of China, Hefei, Anhui, China.
 - *2013.09 - 2017.06*, B.Eng. in Electronic Information Engineering, Hefei University of Technology, Hefei, Anhui, China.
 
@@ -215,5 +213,5 @@ His research focuses on the convergence of **wireless sensing**, **computational
 
 # 🛠 Service
 - *Conference Organization*: Organizing Committee Member (Local Arrangements), ICIBM 2026.
-- *Conference Reviews*: ACM CHASE'25, IEEE ICRA'27, IEEE BHI'25'26, IEEE BSN'23'24, PERC'26.
-- *Journal Reviews*: IEEE TMC, ACM HEALTH, IEEE OJEMB, Scientific Reports, Smart Health.
+- *Conference Reviews*: IEEE ICRA'27, IEEE ISPA'26, IEEE BHI'25'26, IEEE BSN'23'24, PERC'26.
+- *Journal Reviews*: IEEE TMC, IEEE Sensors Journal, ACM HEALTH, IEEE OJEMB, Scientific Reports, Smart Health, International Journal of Intelligent Robotics and Applications.
