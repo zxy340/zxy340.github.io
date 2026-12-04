@@ -19,6 +19,7 @@ His research focuses on the convergence of **wireless sensing**, **computational
 # 🔥 News
 
 <ul class="news-list">
+<li><span class="ntag pub">Publication</span>One first-author paper is accepted in Information (MDPI). <span class="ndate">(2026/11)</span></li>
 <li><span class="ntag activity">Activity</span>I presented <i>Autonomous Robotic Inspection of Building Thermal Insulation via Subsurface mmWave Sensing</i> (talk and poster) at IEEE/RSJ IROS 2026 in Pittsburgh, PA. <span class="ndate">(2026/09)</span></li>
 <li><span class="ntag activity">Activity</span>I joined the Department of Computer Science and Engineering at the University at Buffalo as a Postdoctoral Associate, working with Prof. Wenyao Xu. <span class="ndate">(2026/09)</span></li>
 <li><span class="ntag pub">Publication</span>One paper is accepted in ACM HumanSys 2026. <span class="ndate">(2026/08)</span></li>
@@ -27,7 +28,7 @@ His research focuses on the convergence of **wireless sensing**, **computational
 <li><span class="ntag pub">Publication</span>One paper is accepted in IEEE HealthCom 2026. <span class="ndate">(2026/08)</span></li>
 <li><span class="ntag activity">Activity</span>I defended my Ph.D. dissertation, <i>Toward High-Resolution and High-Capacity mmWave Sensing Technology for Medical Applications</i>. <span class="ndate">(2026/07)</span></li>
 <li><span class="ntag pub">Publication</span>One paper is accepted in UbiComp/IMWUT 2026. <span class="ndate">(2026/07)</span></li>
-<li><span class="ntag pub">Publication</span>One first-author paper is accepted in ICIBM 2026. <span class="ndate">(2026/07)</span></li>
+<li><span class="ntag pub">Publication</span>One first-author paper is accepted for oral presentation at ICIBM 2026. <span class="ndate">(2026/07)</span></li>
 <li><span class="ntag pub">Publication</span>One first-author paper is accepted in IEEE/RSJ IROS 2026. <span class="ndate">(2026/06)</span></li>
 <li><span class="ntag activity">Activity</span>Demonstrated my mmWave clinical wound-imaging station at the SUNY Research Expo. <span class="ndate">(2026/03)</span></li>
 <li><span class="ntag activity">Activity</span>Ran a Community Engagement Studio at the UB CTSI, gathering design feedback from a 12-member community expert panel. <span class="ndate">(2026/02)</span></li>
@@ -39,6 +40,46 @@ His research focuses on the convergence of **wireless sensing**, **computational
 # 📝 Publications
 
 <ul class="publist">
+<li>
+  <div class="pubbadge"><span class="vbadge">IMWUT 2026</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Speech Annotation and Transcription Enhancer (SATE): An Automated System for Child Language Sample Analysis</div>
+    <div class="pauthors">Shuwei Hou, Wei Bo, L. Cao, Varun Shijo, Chuhui Liu, <b>Xiaoyu Zhang</b>, L. Guo, and Wenyao Xu</div>
+    <div class="pvenue"><em>In Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies</em> 2026<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">IROS 2026</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Autonomous Robotic Inspection of Building Thermal Insulation via Subsurface mmWave Sensing</div>
+    <div class="pauthors"><b>Xiaoyu Zhang</b>, Ye Zhan, Chenhan Xu, Zhengxiong Li, Chuqin Huang, Yanda Cheng, Licheng Liang, Wei Bo, Jun Xia, Chi Zhou, Hongyue Sun, and Wenyao Xu</div>
+    <div class="pvenue"><em>In Proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems</em> 2026<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">npj Imaging 2026</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Predictive modeling of chronic foot ulcer outcomes using longitudinal photoacoustic imaging</div>
+    <div class="pauthors">Yanda Cheng, Chuqin Huang, Shuliang Yu, Saptarshi Chakraborty, Yunqi Xi, Robert W. Bing, Huijuan Zhang, <b>Xiaoyu Zhang</b>, Isabel Komornicki, Linda M. Harris, Wenyao Xu, and Jun Xia</div>
+    <div class="pvenue"><em>In npj Imaging</em> 2026<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">Information 2026</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Matching Speech Models to ADRD Subtypes: An Exploratory Benchmark</div>
+    <div class="pauthors"><b>Xiaoyu Zhang</b>, Longxiang Pan, Wei Bo, Anarghya Das, and Wenyao Xu</div>
+    <div class="pvenue"><em>In Information (MDPI)</em> 2026<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">HealthCom 2026</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Pool or Specialize? Anatomic-Site Domain Shift in Melanoma Classification</div>
+    <div class="pauthors">Nicholas Wei, Austin Xu, and <b>Xiaoyu Zhang</b></div>
+    <div class="pvenue"><em>In Proceedings of the 2026 IEEE International Conference on E-health Networking, Application &amp; Services</em> 2026<em></em></div>
+  </div>
+</li>
 <li>
   <div class="pubbadge"><span class="vbadge">HumanSys 2026</span></div>
   <div class="pubbody">
@@ -53,46 +94,6 @@ His research focuses on the convergence of **wireless sensing**, **computational
     <div class="ptitle">Towards Deployment-Aware Evaluation of COTS mmWave Radar for Privacy-Aware Surveillance</div>
     <div class="pauthors">Kirtirajsinh Parmar, Liyao Li, <b>Xiaoyu Zhang</b>, Wei Bo, Yaxiong Xie, and Wenyao Xu</div>
     <div class="pvenue"><em>In Proceedings of the ACM Workshop on Wireless of the Students, by the Students, and for the Students (S3, ACM MobiCom workshop)</em> 2026<em></em></div>
-  </div>
-</li>
-<li>
-  <div class="pubbadge"><span class="vbadge">IROS 2026</span></div>
-  <div class="pubbody">
-    <div class="ptitle">Autonomous Robotic Inspection of Building Thermal Insulation via Subsurface mmWave Sensing</div>
-    <div class="pauthors"><b>Xiaoyu Zhang</b>, Ye Zhan, Chenhan Xu, Zhengxiong Li, Chuqin Huang, Yanda Cheng, Licheng Liang, Wei Bo, Jun Xia, Chi Zhou, Hongyue Sun, and Wenyao Xu</div>
-    <div class="pvenue"><em>In Proceedings of the 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems</em> 2026<em></em></div>
-  </div>
-</li>
-<li>
-  <div class="pubbadge"><span class="vbadge">IMWUT 2026</span></div>
-  <div class="pubbody">
-    <div class="ptitle">Speech Annotation and Transcription Enhancer (SATE): An Automated System for Child Language Sample Analysis</div>
-    <div class="pauthors">Shuwei Hou, Wei Bo, L. Cao, Varun Shijo, Chuhui Liu, <b>Xiaoyu Zhang</b>, L. Guo, and Wenyao Xu</div>
-    <div class="pvenue"><em>In Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies</em> 2026<em></em></div>
-  </div>
-</li>
-<li>
-  <div class="pubbadge"><span class="vbadge">ICIBM 2026</span></div>
-  <div class="pubbody">
-    <div class="ptitle">Matching Speech Models to ADRD Subtypes: A Mechanistic Benchmark</div>
-    <div class="pauthors"><b>Xiaoyu Zhang</b>, Wei Bo, Anarghya Das, Longxiang Pan, and Wenyao Xu</div>
-    <div class="pvenue"><em>In Proceedings of the 2026 International Conference on Intelligent Biology and Medicine</em> 2026<em></em></div>
-  </div>
-</li>
-<li>
-  <div class="pubbadge"><span class="vbadge">npj Imaging 2026</span></div>
-  <div class="pubbody">
-    <div class="ptitle">Predictive modeling of chronic foot ulcer outcomes using longitudinal photoacoustic imaging</div>
-    <div class="pauthors">Yanda Cheng, Chuqin Huang, Shuliang Yu, Saptarshi Chakraborty, Yunqi Xi, Robert W. Bing, Huijuan Zhang, <b>Xiaoyu Zhang</b>, Isabel Komornicki, Linda M. Harris, Wenyao Xu, and Jun Xia</div>
-    <div class="pvenue"><em>In npj Imaging</em> 2026<em></em></div>
-  </div>
-</li>
-<li>
-  <div class="pubbadge"><span class="vbadge">HealthCom 2026</span></div>
-  <div class="pubbody">
-    <div class="ptitle">Pool or Specialize? Anatomic-Site Domain Shift in Melanoma Classification</div>
-    <div class="pauthors">Nicholas Wei, Austin Xu, and <b>Xiaoyu Zhang</b></div>
-    <div class="pvenue"><em>In Proceedings of the 2026 IEEE International Conference on E-health Networking, Application &amp; Services</em> 2026<em></em></div>
   </div>
 </li>
 <li>
@@ -112,23 +113,6 @@ His research focuses on the convergence of **wireless sensing**, **computational
   </div>
 </li>
 <li>
-  <div class="pubbadge"><span class="vbadge">HumanSys 2025</span>
-  <span class="abadge">Best Paper<br>Candidate</span></div>
-  <div class="pubbody">
-    <div class="ptitle">Through-dressing Wound Monitoring Based on the mmWave Sensor</div>
-    <div class="pauthors"><b>Xiaoyu Zhang</b>, Zhengxiong Li, Yanda Cheng, Chenhan Xu, Chuqin Huang, Emma Zhang, Ye Zhan, Wei Bo, Jun Xia, and Wenyao Xu</div>
-    <div class="pvenue"><em>In Proceedings of the 3rd International Workshop on Human-Centered Sensing, Modeling, and Intelligent Systems (ACM SenSys workshop)</em> 2025<em></em></div>
-  </div>
-</li>
-<li>
-  <div class="pubbadge"><span class="vbadge">Sensors 2025</span></div>
-  <div class="pubbody">
-    <div class="ptitle">A Comprehensive Survey of Research Trends in mmWave Technologies for Medical Applications</div>
-    <div class="pauthors"><b>Xiaoyu Zhang</b>, Chuhui Liu, Yanda Cheng, Zhengxiong Li, Chenhan Xu, Chuqin Huang, Ye Zhan, Wei Bo, Jun Xia, and Wenyao Xu</div>
-    <div class="pvenue"><em>In Sensors</em> 2025<em></em></div>
-  </div>
-</li>
-<li>
   <div class="pubbadge"><span class="vbadge">Photoacoustics 2025</span></div>
   <div class="pubbody">
     <div class="ptitle">Radiomics-Driven Perfusion Prediction in Clinical Photoacoustic Foot Imaging</div>
@@ -142,6 +126,23 @@ His research focuses on the convergence of **wireless sensing**, **computational
     <div class="ptitle">Enhanced clinical photoacoustic vascular imaging through a skin localization network and adaptive weighting</div>
     <div class="pauthors">Chuqin Huang, Emily Zheng, Wenhan Zheng, Huijuan Zhang, Yanda Cheng, <b>Xiaoyu Zhang</b>, Varun Shijo, Robert W. Bing, Isabel Komornicki, Linda M. Harris, Ermelinda Bonaccio, Kazuaki Takabe, Emma Zhang, Wenyao Xu, and Jun Xia</div>
     <div class="pvenue"><em>In Photoacoustics</em> 2025<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">Sensors 2025</span></div>
+  <div class="pubbody">
+    <div class="ptitle">A Comprehensive Survey of Research Trends in mmWave Technologies for Medical Applications</div>
+    <div class="pauthors"><b>Xiaoyu Zhang</b>, Chuhui Liu, Yanda Cheng, Zhengxiong Li, Chenhan Xu, Chuqin Huang, Ye Zhan, Wei Bo, Jun Xia, and Wenyao Xu</div>
+    <div class="pvenue"><em>In Sensors</em> 2025<em></em></div>
+  </div>
+</li>
+<li>
+  <div class="pubbadge"><span class="vbadge">HumanSys 2025</span>
+  <span class="abadge">Best Paper<br>Candidate</span></div>
+  <div class="pubbody">
+    <div class="ptitle">Through-dressing Wound Monitoring Based on the mmWave Sensor</div>
+    <div class="pauthors"><b>Xiaoyu Zhang</b>, Zhengxiong Li, Yanda Cheng, Chenhan Xu, Chuqin Huang, Emma Zhang, Ye Zhan, Wei Bo, Jun Xia, and Wenyao Xu</div>
+    <div class="pvenue"><em>In Proceedings of the 3rd International Workshop on Human-Centered Sensing, Modeling, and Intelligent Systems (ACM SenSys workshop)</em> 2025<em></em></div>
   </div>
 </li>
 <li>
@@ -193,6 +194,7 @@ His research focuses on the convergence of **wireless sensing**, **computational
 
 # 💬 Talks
 - *2026.09*, Conference talk and poster, IEEE/RSJ IROS 2026, Pittsburgh, PA — *Autonomous Robotic Inspection of Building Thermal Insulation via Subsurface mmWave Sensing*.
+- *2026.08*, Oral presentation, ICIBM 2026, Buffalo, NY — *Matching Speech Models to ADRD Subtypes: A Mechanistic Benchmark*.
 - *2026.07*, Ph.D. Dissertation Defense, University at Buffalo — *Toward High-Resolution and High-Capacity mmWave Sensing Technology for Medical Applications*.
 - *2026.03*, Live demonstration, SUNY Research Expo — mmWave clinical wound-imaging station.
 - *2026.02*, Community Engagement Studio, UB Clinical and Translational Science Institute (CTSI) — wound-measurement device design review with a 12-member community expert panel.
