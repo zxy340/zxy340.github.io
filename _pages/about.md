@@ -14,7 +14,7 @@ redirect_from:
 
 Xiaoyu Zhang is a Postdoctoral Associate in the Department of Computer Science and Engineering at the [State University of New York at Buffalo](https://www.buffalo.edu/), Buffalo NY, United States, working with [Prof. Wenyao Xu](https://cse.buffalo.edu/~wenyaoxu/). He received his Ph.D. in Computer Science and Engineering from the University at Buffalo in 2026, co-advised by Prof. Wenyao Xu and [Prof. Yaxiong Xie](https://xieyaxiongfly.github.io/), his M.Eng. degree in Electronics and Communication Engineering from the [University of Science and Technology of China](https://en.ustc.edu.cn/), Hefei Anhui, China, and his B.Eng. degree in Electronic Information Engineering from Hefei University of Technology, Hefei Anhui, China.
 
-His research focuses on the convergence of **wireless sensing**, **computational imaging**, and **smart health**. He turns low-cost commodity mmWave radar into a high-resolution imaging instrument for the human body, and the system built in his dissertation now images wounds *through their dressings* at a vascular surgery clinic under an IRB-approved protocol. He works along three lines: mmWave sensing of the human body, multimodal medical AI, and sensing for sustainability.
+His research focuses on the convergence of **smart health**, **wireless sensing**, and **medical AI**. He turns low-cost commodity mmWave radar into a high-resolution imaging instrument for the human body, and the system built in his dissertation now images wounds *through their dressings* at a vascular surgery clinic under an IRB-approved protocol. He works along three lines: mmWave sensing of the human body, multimodal medical AI, and sensing for sustainability.
 
 # 🔥 News
 
